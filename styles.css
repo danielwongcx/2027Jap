@@ -1038,40 +1038,286 @@ textarea {
   color: var(--ink-secondary);
 }
 
-/* WhatsApp Poll Builder */
+/* 3-Stage Broad-to-Deep Funnel & WhatsApp Poll Builder */
+.funnel-stepper {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.funnel-step-tab {
+  text-align: left;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  padding: 13px 15px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.funnel-step-tab:hover {
+  background: var(--bg-sand);
+}
+
+.funnel-step-tab.active {
+  background: var(--accent-indigo);
+  border-color: var(--accent-indigo);
+  color: #ffffff;
+  box-shadow: var(--shadow-sm);
+}
+
+.funnel-step-num {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--accent-vermilion);
+}
+
+.funnel-step-tab.active .funnel-step-num {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.funnel-step-name {
+  font-size: 0.94rem;
+  font-weight: 700;
+}
+
+.funnel-step-summary {
+  font-size: 0.77rem;
+  color: var(--ink-secondary);
+}
+
+.funnel-step-tab.active .funnel-step-summary {
+  color: rgba(255, 255, 255, 0.9);
+}
+
 .poll-builder-box {
   background: var(--bg-surface);
   border: 1px solid var(--border-hairline);
   border-radius: var(--radius-lg);
   padding: 24px;
   display: grid;
-  grid-template-columns: 0.95fr 1.05fr;
+  grid-template-columns: 0.98fr 1.02fr;
   gap: 24px;
   box-shadow: var(--shadow-sm);
 }
 
-.poll-selected-list {
-  display: grid;
-  gap: 10px;
-  margin: 12px 0 16px;
+.funnel-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
 }
 
-.poll-item-row {
+.funnel-panel.hidden {
+  display: none;
+}
+
+.funnel-panel-head {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.funnel-panel-head h3 {
+  margin: 0;
+  font-size: 1.04rem;
+}
+
+.funnel-meta-badge {
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 4px;
+  background: var(--accent-indigo-soft);
+  color: var(--accent-indigo);
+}
+
+.funnel-check-grid {
+  display: grid;
+  gap: 8px;
+}
+
+.funnel-check-item {
+  display: flex;
+  align-items: flex-start;
   gap: 10px;
   padding: 10px 12px;
   background: var(--bg-canvas);
   border: 1px solid var(--border-hairline);
   border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: border-color 0.14s ease, background-color 0.14s ease;
+}
+
+.funnel-check-item:hover {
+  background: var(--bg-sand);
+}
+
+.funnel-check-item.checked {
+  background: var(--accent-indigo-soft);
+  border-color: rgba(30, 58, 95, 0.38);
+}
+
+.funnel-check-item input[type="checkbox"] {
+  margin-top: 3px;
+  width: 16px;
+  height: 16px;
+  accent-color: var(--accent-indigo);
+  flex-shrink: 0;
+}
+
+.funnel-check-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.funnel-check-title {
+  display: block;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+}
+
+.funnel-check-sub {
+  display: block;
+  font-size: 0.77rem;
+  color: var(--ink-secondary);
+  margin-top: 2px;
+}
+
+.funnel-narrowed-list {
+  display: grid;
+  gap: 8px;
+  max-height: 360px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.funnel-step-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.wa-panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.wa-panel-block.hidden {
+  display: none;
+}
+
+.wa-limit-note {
+  background: var(--accent-amber-soft);
+  border: 1px solid rgba(167, 110, 27, 0.25);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+  font-size: 0.81rem;
+  color: var(--ink-primary);
+  margin-bottom: 12px;
+}
+
+.native-poll-fields {
+  display: grid;
+  gap: 8px;
+}
+
+.native-poll-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 12px;
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-sm);
+}
+
+.native-poll-row.question-row {
+  background: var(--accent-indigo-soft);
+  border-color: rgba(30, 58, 95, 0.25);
+}
+
+.native-poll-text-wrap {
+  flex: 1;
+  min-width: 0;
+}
+
+.native-poll-kicker {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.73rem;
+  font-weight: 700;
+  color: var(--ink-muted);
+  margin-bottom: 2px;
+}
+
+.native-poll-val {
   font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--ink-primary);
+  word-break: break-word;
+}
+
+.copy-pill-btn {
+  border: 1px solid var(--border-strong);
+  background: var(--bg-surface);
+  color: var(--ink-primary);
+  border-radius: var(--radius-sm);
+  padding: 6px 10px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: all 0.14s ease;
+}
+
+.copy-pill-btn:hover {
+  background: var(--bg-sand);
+}
+
+.copy-pill-btn.copied {
+  background: var(--accent-moss);
+  border-color: var(--accent-moss);
+  color: #ffffff;
+}
+
+.companion-link-box {
+  margin-top: 12px;
+  padding: 12px;
+  background: var(--bg-surface);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-sm);
+  display: grid;
+  gap: 8px;
+}
+
+.companion-url-preview {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--accent-indigo);
+  word-break: break-all;
 }
 
 .poll-controls {
   display: grid;
   gap: 10px;
-  margin-bottom: 14px;
 }
 
 .poll-controls label {
@@ -1350,7 +1596,8 @@ dialog.reunion-dialog::backdrop {
     grid-column: span 2;
   }
 
-  .tips-grid {
+  .tips-grid,
+  .funnel-stepper {
     grid-template-columns: 1fr;
   }
 

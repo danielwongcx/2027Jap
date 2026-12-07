@@ -7,6 +7,66 @@ window.REUNION_DATA = {
     exchangeNote: "所有價目以港幣 (HKD) 計算，實際團費及稅項以 2027 年初各旅行社正式開賣五月團位為準。"
   },
 
+  regions: [
+    {
+      id: "hokkaido",
+      label: "北海道",
+      pollLabel: "北海道（清酒酒造・和牛松葉蟹・溫泉）"
+    },
+    {
+      id: "hokuriku",
+      label: "中部・北陸",
+      pollLabel: "中部・北陸（5月立山黑部雪壁・上高地・白川鄉）"
+    },
+    {
+      id: "kyushu",
+      label: "九州",
+      pollLabel: "九州（觀光鐵道・福岡1:1高達・中洲屋台）"
+    },
+    {
+      id: "shikoku-sanin",
+      label: "四國・山陰山陽",
+      pollLabel: "四國・山陰山陽（秘境溪谷・道後溫泉・兒島牛仔褲）"
+    },
+    {
+      id: "kanto",
+      label: "東京・關東",
+      pollLabel: "東京・關東（富士山・草津/箱根溫泉・鎌倉情懷）"
+    },
+    {
+      id: "kansai",
+      label: "大阪・關西",
+      pollLabel: "大阪・關西（黑潮海鮮・天橋立・市區自由宵夜）"
+    }
+  ],
+
+  funnelDates: [
+    {
+      id: "may12-6d",
+      label: "5月12–17日（佛誕請3放6・6天團）【最推薦】",
+      pollOption: "5月12–17日｜佛誕請3放6（6天團・最推薦）",
+      daysAllowed: [6]
+    },
+    {
+      id: "may13-5d",
+      label: "5月13–17日（佛誕請2放5・5天團）",
+      pollOption: "5月13–17日｜佛誕請2放5（5天團・最少請假）",
+      daysAllowed: [5]
+    },
+    {
+      id: "may20-67d",
+      label: "5月20–25/26日（5月下旬錯峰低水期・6–7天團）",
+      pollOption: "5月20–26日｜5月下旬錯峰低水期（6–7天團）",
+      daysAllowed: [6, 7]
+    },
+    {
+      id: "may14-7d",
+      label: "5月14–20日 或 21–27日（週五出發・7天深度團）",
+      pollOption: "5月14–20日或21–27日｜週五出發（7天深度團）",
+      daysAllowed: [7]
+    }
+  ],
+
   dateWindows: [
     {
       id: "golden-week-avoid",
@@ -129,6 +189,7 @@ window.REUNION_DATA = {
       title: "立山黑部（雪の大谷）、上高地、白川鄉、兼六園、名古屋城 5天之旅",
       days: 5,
       region: "中部・北陸",
+      regionGroup: "hokuriku",
       themeTags: ["雪壁奇景", "溫泉", "無購物"],
       basePriceHkd: 9899,
       extraFeesEstimateHkd: 2100,
@@ -156,6 +217,7 @@ window.REUNION_DATA = {
       title: "【JR九州鐵道＋1:1實物大高達】直航福岡、別府、阿蘇火山、熊本、雲仙地獄、九十九島 7天之旅",
       days: 7,
       region: "九州",
+      regionGroup: "kyushu",
       themeTags: ["男團必去", "鐵道", "溫泉", "自由日"],
       basePriceHkd: 9899,
       extraFeesEstimateHkd: 2400,
@@ -183,6 +245,7 @@ window.REUNION_DATA = {
       title: "北海道・道南函館山夜景、五稜郭、洞爺湖、小樽酒造溫泉 6天團",
       days: 6,
       region: "北海道",
+      regionGroup: "hokkaido",
       themeTags: ["清酒酒造", "溫泉", "高性價比"],
       basePriceHkd: 7899,
       extraFeesEstimateHkd: 2250,
@@ -210,6 +273,7 @@ window.REUNION_DATA = {
       title: "立山黑部雪壁奇景、名古屋、大阪 6天之旅【保證入住琵琶湖 Marriott 溫泉酒店】",
       days: 6,
       region: "中部・關西",
+      regionGroup: "hokuriku",
       themeTags: ["雪壁奇景", "五星國際品牌", "無購物"],
       basePriceHkd: 10999,
       extraFeesEstimateHkd: 2250,
@@ -237,6 +301,7 @@ window.REUNION_DATA = {
       title: "【EGL深度遊・日本山陰地區】直航大阪、鳥取砂丘、境港鬼太郎街、出雲大社、兒島牛仔褲街 7天",
       days: 7,
       region: "山陰・山陽・關西",
+      regionGroup: "shikoku-sanin",
       themeTags: ["男團必去", "深度秘景", "美食"],
       basePriceHkd: 10699,
       extraFeesEstimateHkd: 2400,
@@ -264,6 +329,7 @@ window.REUNION_DATA = {
       title: "【大阪・神戶・京都・宇治・和歌山】黑潮海鮮市場、天龍寺、2日全日自由活動 溫泉美食6天團",
       days: 6,
       region: "關西",
+      regionGroup: "kansai",
       themeTags: ["高自由度", "高性價比", "海鮮美食", "溫泉"],
       basePriceHkd: 6199,
       extraFeesEstimateHkd: 2250,
@@ -291,6 +357,7 @@ window.REUNION_DATA = {
       title: "7天【嶄新日本北陸】四縣體驗遊（新潟・佐渡島・金澤・白川鄉・上高地）【Joy in One 全包】",
       days: 7,
       region: "北陸・新潟・長野",
+      regionGroup: "hokuriku",
       themeTags: ["全包價", "深度秘景", "溫泉", "高質享受"],
       basePriceHkd: 19990,
       extraFeesEstimateHkd: 0,
@@ -318,6 +385,7 @@ window.REUNION_DATA = {
       title: "四國・德島・愛媛・廣島・岡山・大阪 6天悠閒溫泉賞景精選",
       days: 6,
       region: "四國・中國地區・大阪",
+      regionGroup: "shikoku-sanin",
       themeTags: ["深度秘景", "溫泉", "高性價比"],
       basePriceHkd: 6799,
       extraFeesEstimateHkd: 2250,
@@ -345,6 +413,7 @@ window.REUNION_DATA = {
       title: "北海道尊貴品味 6天團【札幌・二世古・白老牛燒肉・松葉蟹放題】",
       days: 6,
       region: "北海道",
+      regionGroup: "hokkaido",
       themeTags: ["和牛海鮮", "五星國際品牌", "溫泉"],
       basePriceHkd: 8999,
       extraFeesEstimateHkd: 2250,
@@ -372,6 +441,7 @@ window.REUNION_DATA = {
       title: "【EGL東瀛遊開飯團！】東京・箱根・富士山・伊豆 旬の食材地道美食溫泉 5天之旅",
       days: 5,
       region: "關東・伊豆・箱根",
+      regionGroup: "kanto",
       themeTags: ["和牛海鮮", "溫泉", "高質享受"],
       basePriceHkd: 12399,
       extraFeesEstimateHkd: 2100,
@@ -398,6 +468,7 @@ window.REUNION_DATA = {
       title: "東京・富士山（本栖湖芝櫻祭）・日立海濱公園粉蝶花・小田原城・修善寺溫泉 6天之旅",
       days: 6,
       region: "關東・茨城・伊豆",
+      regionGroup: "kanto",
       themeTags: ["季節限定", "溫泉", "無購物"],
       basePriceHkd: 9599,
       extraFeesEstimateHkd: 2250,
@@ -425,6 +496,7 @@ window.REUNION_DATA = {
       title: "大阪・四國（祖谷溪谷蔓藤橋・大步危遊覽船）・岡山 6天溫泉深度之旅",
       days: 6,
       region: "四國・岡山・大阪",
+      regionGroup: "shikoku-sanin",
       themeTags: ["深度秘景", "溫泉", "無購物"],
       basePriceHkd: 9699,
       extraFeesEstimateHkd: 2250,
@@ -452,6 +524,7 @@ window.REUNION_DATA = {
       title: "本州山口縣・北九州・福岡・大分・柳川 6天團（角島大橋・元乃隅神社）",
       days: 6,
       region: "山口・北九州",
+      regionGroup: "kyushu",
       themeTags: ["男團必去", "深度秘景", "溫泉", "高性價比"],
       basePriceHkd: 6899,
       extraFeesEstimateHkd: 2250,
@@ -479,6 +552,7 @@ window.REUNION_DATA = {
       title: "白川鄉合掌村・兼六園・東尋坊奇岩・京都金閣寺・大阪溫泉美食 6天團",
       days: 6,
       region: "北陸・關西",
+      regionGroup: "hokuriku",
       themeTags: ["溫泉", "高性價比", "經典地標"],
       basePriceHkd: 7499,
       extraFeesEstimateHkd: 2250,
@@ -505,6 +579,7 @@ window.REUNION_DATA = {
       title: "東京半自由行「大正浪漫」川越小江戶、柴又帝釋天 5天團【免收服務費＋2天自由活動】",
       days: 5,
       region: "東京・關東",
+      regionGroup: "kanto",
       themeTags: ["高自由度", "免服務費", "無購物"],
       basePriceHkd: 6999,
       extraFeesEstimateHkd: 1350,
@@ -531,6 +606,7 @@ window.REUNION_DATA = {
       title: "伊豆・鎌倉・富士山・東京賞景溫泉 5天精選團（三島大吊橋 Sky Walk）",
       days: 5,
       region: "關東・伊豆・鎌倉",
+      regionGroup: "kanto",
       themeTags: ["情懷打卡", "溫泉", "高性價比"],
       basePriceHkd: 5799,
       extraFeesEstimateHkd: 2100,
@@ -557,6 +633,7 @@ window.REUNION_DATA = {
       title: "直航東京・川越小江戶・輕井澤・日本三名泉「草津溫泉」兩晚溫泉 5天之旅",
       days: 5,
       region: "東京・群馬・輕井澤",
+      regionGroup: "kanto",
       themeTags: ["名泉溫泉", "高性價比", "馬拉松選項"],
       basePriceHkd: 6999,
       extraFeesEstimateHkd: 2100,
@@ -583,6 +660,7 @@ window.REUNION_DATA = {
       title: "日本北海道皇牌精選 6天團（札幌・登別・函館山夜景・小樽・頭大佛殿）",
       days: 6,
       region: "北海道",
+      regionGroup: "hokkaido",
       themeTags: ["溫泉", "建築名所", "海鮮美食"],
       basePriceHkd: 7999,
       extraFeesEstimateHkd: 2250,
@@ -609,6 +687,7 @@ window.REUNION_DATA = {
       title: "日本關西超值抵玩 5天團【連住 4 晚大阪同一酒店・神戶牛定食】",
       days: 5,
       region: "關西",
+      regionGroup: "kansai",
       themeTags: ["超高性價比", "免搬酒店", "美食"],
       basePriceHkd: 4799,
       extraFeesEstimateHkd: 2100,
@@ -626,6 +705,168 @@ window.REUNION_DATA = {
       whyForBros: "如果同學群當中有人預算較緊、想用 $7,000 內搞掂晒機票酒店交通食宿，呢團連住 4 晚大阪同一酒店最方便晚上各自喺心齋橋道頓堀飲酒聚舊，唔洗驚飲醉唔記得自己住邊間酒店！",
       caveat: "屬經濟抵玩線，沒有溫泉旅館體驗，酒店及餐食等級屬於實用標準級。",
       officialUrl: "http://www.sunflower.com.hk/OnlineBooking/?TourCode=JOSS05SS"
+    },
+    {
+      id: "egl-htjsaa05",
+      agencyId: "egl",
+      agencyName: "東瀛遊",
+      code: "HTJSAA05",
+      title: "直航北海道・札幌、小樽、登別、富良野 開心輕鬆 5天溫泉之旅",
+      days: 5,
+      region: "北海道",
+      regionGroup: "hokkaido",
+      themeTags: ["溫泉", "高性價比", "經典地標"],
+      basePriceHkd: 8299,
+      extraFeesEstimateHkd: 2100,
+      feeNote: "參考價 HK$8,299 起，另計稅項燃油約 $1,350 ＋ 5天服務費約 $750。",
+      may2027Status: "常規北海道 5 天線，5 月班次預計 2027 Q1 陸續推出",
+      onsenNights: 2,
+      freeDays: 0,
+      brosFitScore: 88,
+      highlights: [
+        "5 天短假飛北海道直擊道央精華：札幌、小樽、登別溫泉鄉與富良野",
+        "造訪「登別伊達時代村」體驗江戶武士忍者文化 ＋ 地獄谷奇景",
+        "入住登別或洞爺溫泉酒店，晚上盡情浸湯嘆北海道美食",
+        "札幌大通公園與薄野夜生活區近在咫尺"
+      ],
+      whyForBros: "想去北海道但又只可以請 2 日 AL 放 5 日（5 月 13–17 日）？呢個東瀛遊 5 天北海道團正好解決「北海道通常要 6–7 日」嘅痛點，免卻長途拉車去函館，集中玩道央食海鮮飲札幌生啤。",
+      caveat: "5 月北海道富良野薰衣草尚未開花（7 月先開），主要睇初夏山景及都市美食溫泉。",
+      officialUrl: "https://www.egltours.com/website/tour-line/%E6%97%A5%E6%9C%AC%E7%B7%9A"
+    },
+    {
+      id: "miramar-jkfu05",
+      agencyId: "miramar",
+      agencyName: "美麗華旅遊",
+      code: "JKFU05",
+      title: "北九州・福岡・別府 5天團（門司港・湯布院・系島夫婦岩・一蘭之森拉麵工房）",
+      days: 5,
+      region: "北九州・福岡",
+      regionGroup: "kyushu",
+      themeTags: ["高性價比", "溫泉", "美食"],
+      basePriceHkd: 5599,
+      extraFeesEstimateHkd: 2100,
+      feeNote: "基本優惠價 HK$5,599 起，另計稅項燃油約 $1,350 ＋ 5天服務費約 $750，落樓約 7 千中。",
+      may2027Status: "已公佈 2027年3月16日至8月31日 行程版本（5月適用）",
+      onsenNights: 1,
+      freeDays: 0,
+      brosFitScore: 88,
+      highlights: [
+        "【男人的拉麵朝聖】「一蘭之森」博多拉麵製作工場見學 ＋ 品嚐限定豚骨拉麵",
+        "九州必到海岸絕景「系島」櫻井二見浦・夫婦岩 ＋ 門司港懷舊街區",
+        "別府「海地獄」＋ 湯布院小鎮・金鱗湖 ＋ 太宰府天滿宮",
+        "5 字頭超低入場門檻，極易配合佛誕「請 2 放 5」快閃九州"
+      ],
+      whyForBros: "唔洗請咁多假、落樓 7 千幾蚊就有齊一蘭拉麵工場、門司港、別府地獄溫泉同福岡市區，博多夜晚一班人行落屋台食串燒飲清酒超爽快。",
+      caveat: "行程不含自由活動全日，但福岡當晚有充足晚間時間出去食宵夜。",
+      officialUrl: "https://tour.hkmiramartravel.com/jkfu05"
+    },
+    {
+      id: "wingon-ajkbp05nb",
+      agencyId: "wingon",
+      agencyName: "永安旅遊",
+      code: "AJKBP05NB",
+      title: "長崎・福岡賞海豚 5天美景之旅【尊享香港航空貴賓室・稻佐山夜景・雲仙地獄】",
+      days: 5,
+      region: "九州・長崎",
+      regionGroup: "kyushu",
+      themeTags: ["深度秘景", "溫泉", "無購物"],
+      basePriceHkd: 7099,
+      extraFeesEstimateHkd: 2100,
+      feeNote: "優惠價 HK$7,099 起，另計稅項燃油約 $1,350 ＋ 5天服務費約 $750；送香港航空貴賓室。",
+      may2027Status: "明確標註《4月1日起出發適用》（5月全月適用・全程無購物）",
+      onsenNights: 1,
+      freeDays: 0,
+      brosFitScore: 89,
+      highlights: [
+        "南島原出海乘船近距離觀賞野生海豚群（5 月出海海面平穩舒適）",
+        "日本新三大夜景「長崎稻佐山展望台」（包乘玻璃纜車登山）",
+        "雲仙地獄「大叫喚地獄展望所」＋ 福岡市區購物美食",
+        "全程無購物保證 ＋ 出發前尊享香港航空貴賓室"
+      ],
+      whyForBros: "4 月起新版本已列明適用！5 月風和日麗去南島原出海睇野生海豚，夜晚再上稻佐山睇千萬夜景兼雲仙浸硫磺溫泉，加上出發入 Lounge 飲返兩杯先上機，43 歲兄弟團夠晒寫意。",
+      caveat: "野生海豚觀賞受當天海象天氣影響；本團集中於西九州長崎與福岡，沒有前往別府或熊本。",
+      officialUrl: "https://www.wingontravel.com/tours/list/country-78-day-5.html"
+    },
+    {
+      id: "miramar-jchh05",
+      agencyId: "miramar",
+      agencyName: "美麗華旅遊",
+      code: "JCHH05",
+      title: "四國・德島・愛媛・廣島・岡山・大阪 5天悠閒溫泉賞景精選",
+      days: 5,
+      region: "四國・中國地區・大阪",
+      regionGroup: "shikoku-sanin",
+      themeTags: ["深度秘景", "溫泉", "高性價比"],
+      basePriceHkd: 5799,
+      extraFeesEstimateHkd: 2100,
+      feeNote: "基本優惠價 HK$5,799 起，另計稅項燃油約 $1,350 ＋ 5天服務費約 $750。",
+      may2027Status: "已公佈 2027年3月16日至8月31日 行程版本（5月適用）",
+      onsenNights: 1,
+      freeDays: 0,
+      brosFitScore: 87,
+      highlights: [
+        "濃縮版 5 天橫跨日本三景「嚴島神社」＋「鳴門海峽渦流」",
+        "愛媛「道後溫泉鄉」＋「別子銅山」淘金體驗 ＋ 香川「天空之鏡」",
+        "挑戰「金刀比羅宮」＋ 親手製作「跳舞烏冬」",
+        "只需 $5,799 起，請 2 日假即可探索瀨戶內海四國精華"
+      ],
+      whyForBros: "睇中美麗華 JCHH06 四國別子銅山同道後溫泉，但老同學只夾到 5 日假？呢個 JCHH05 濃縮版用少 1 日假期同少千幾蚊落樓價搞掂，同樣有嚴島神社、道後溫泉同淘金體驗！",
+      caveat: "5 天走四國加廣島岡山行程相當緊湊，如時間許可仍建議選 6 天版 JCHH06 節奏更舒服。",
+      officialUrl: "https://tour.hkmiramartravel.com/jchh05"
+    },
+    {
+      id: "wingon-ajocs05nb",
+      agencyId: "wingon",
+      agencyName: "永安旅遊",
+      code: "AJOCS05NB",
+      title: "大阪・京都・奈良・和歌山美景玩樂 5天之旅【1天自由活動・貴賓室・無購物】",
+      days: 5,
+      region: "關西",
+      regionGroup: "kansai",
+      themeTags: ["高自由度", "高性價比", "無購物"],
+      basePriceHkd: 5399,
+      extraFeesEstimateHkd: 2100,
+      feeNote: "優惠價 HK$5,399 起，另計稅項燃油約 $1,350 ＋ 5天服務費約 $750；尊享香港航空貴賓室。",
+      may2027Status: "永安皇牌熱賣半自由行線，5 月班次預計 Q1 2027 陸續開放",
+      onsenNights: 0,
+      freeDays: 1,
+      brosFitScore: 86,
+      highlights: [
+        "【預留 1 天大阪全日自由活動】無須強制入主題樂園，兄弟自由約行日本橋／食燒肉",
+        "世界遺產京都「金閣寺」、八坂神社、祇園花見小路 ＋ 奈良東大寺・神鹿公園",
+        "日本百大名城「和歌山城」＋ 紅葉溪庭園",
+        "全程無購物 ＋ 出發前尊享香港航空貴賓室"
+      ],
+      whyForBros: "跟新華 JOSS05SS 同級平價，但永安呢團多咗「全日自由活動」同「出發貴賓室」＋「無購物保證」，落樓 7 千中，最適合想半跟團半自由探索京都大阪的 5 天短假兄弟團。",
+      caveat: "沒有溫泉酒店安排，屬於都市＋古蹟觀光與自由活動混合團。",
+      officialUrl: "https://www.wingontravel.com/tours/dest/japantravel-6-9"
+    },
+    {
+      id: "wingon-ajoda06nb",
+      agencyId: "wingon",
+      agencyName: "永安旅遊",
+      code: "AJODA06NB",
+      title: "京阪神・「海之京都」天橋立・伊根灣遊覽船・黑潮市場 6天寫意之旅【1天自由活動・無購物】",
+      days: 6,
+      region: "關西・海之京都",
+      regionGroup: "kansai",
+      themeTags: ["高自由度", "深度秘景", "海鮮美食", "無購物"],
+      basePriceHkd: 7599,
+      extraFeesEstimateHkd: 2250,
+      feeNote: "參考價 HK$7,599 起，另計稅項燃油約 $1,350 ＋ 6天服務費約 $900；全程無購物。",
+      may2027Status: "全年深度半自由行線，5 月出發日期將於 Q1 2027 公佈",
+      onsenNights: 0,
+      freeDays: 1,
+      brosFitScore: 89,
+      highlights: [
+        "日本三景之一「海之京都・天橋立」（乘吊椅／單軌電車登傘松公園）",
+        "「日本威尼斯」伊根灣乘遊覽船近距離欣賞百年舟屋群",
+        "和歌山電鐵貓列車 ＋ 湯淺醬油工房見學 ＋ 黑潮市場海鮮",
+        "預留 1 天大阪自由活動 ＋ 心齋橋 ／ 神戶港漁人碼頭 ＋ 無購物"
+      ],
+      whyForBros: "去膩了京阪市區但又想留喺關西？天橋立加伊根舟屋係絕佳「大人系關西秘境」！5 月海風爽朗坐船睇舟屋、去黑潮市場食吞拿魚，仲留足一日大阪 Free Day 畀大家自由聚舊飲酒。",
+      caveat: "由大阪來回丹後（天橋立/伊根）車程約 2.5 小時單程，且全團無溫泉旅館住宿。",
+      officialUrl: "https://www.wingontravel.com/tours/list/country-78-day-6.html"
     }
   ],
 
